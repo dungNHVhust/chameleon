@@ -1,0 +1,11 @@
+# Text is stored with LF so the tree builds the same on Windows, WSL, Linux and macOS.
+* text=auto eol=lf
+
+*.sh   text eol=lf
+*.go   text eol=lf
+*.java text eol=lf
+
+# default_chrome.bin is a captured TLS ClientHello embedded with go:embed: never touch its bytes.
+*.bin binary
+*.jar binary
+*.exe binary
